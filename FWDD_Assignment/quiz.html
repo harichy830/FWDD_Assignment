@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz - Animal Facts Cards</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <h1>🐾 AnimalFacts</h1>
+            </div>
+            <button class="mobile-menu-toggle" aria-label="Toggle menu">☰</button>
+            <nav class="main-nav" aria-label="Main navigation">
+                <ul>
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">🏠 HOME</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="about.html" class="nav-link">👥 ABOUT</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="team.html">Our Team</a></li>
+                            <li><a href="reviews.html">Reviews</a></li>
+                            <li><a href="faq.html">FAQ</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a href="animal-cards.html" class="nav-link active">🃏 CARDS</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="animal-cards.html">Flip Cards</a></li>
+                            <li><a href="gallery.html">Gallery</a></li>
+                            <li><a href="fun-facts.html">Fun Facts</a></li>
+                            <li><a href="quiz.html" class="active">Quiz</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a href="blog.html" class="nav-link">📝 BLOG</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="blog.html">Latest Posts</a></li>
+                            <li><a href="learning-tips.html">Learning Tips</a></li>
+                            <li><a href="how-it-works.html">How It Works</a></li>
+                            <li><a href="features.html">Features</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a href="login.html" class="nav-link">🔐 ACCOUNT</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="login.html">Login</a></li>
+                            <li><a href="register.html">Register</a></li>
+                            <li><a href="support.html">Support</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="section">
+            <h2 class="section-title">Test Your Animal Knowledge!</h2>
+            <p>Answer these 10 questions based on our animal facts. Good luck!</p>
+            <div class="fact-tile" >
+                <span id="score" >Score: 0 / 10</span>
+            </div>
+            <div >
+                <button class="btn btn-secondary" onclick="resetQuiz()" >🔄 Reset Quiz</button>
+                <button class="btn btn-primary" onclick="checkAnswers()">✅ Check Answers</button>
+            </div>
+        </section>
+
+        <section class="quiz-grid">
+            
+            <div class="quiz-tile" data-question="0">
+                <p class="quiz-question">1. Which animal sleeps up to 20 hours a day?</p>
+                <div class="quiz-options">
+                    <div class="quiz-option" data-correct="true">🦁 Lion</div>
+                    <div class="quiz-option">🐘 Elephant</div>
+                    <div class="quiz-option">🦒 Giraffe</div>
+                    <div class="quiz-option">🐼 Panda</div>
+                </div>
+            </div>
+
+            
+            <div class="quiz-tile" data-question="1">
+                <p class="quiz-question">2. How many hearts does an octopus have?</p>
+                <div class="quiz-options">
+                    <div class="quiz-option">1</div>
+                    <div class="quiz-option">2</div>
+                    <div class="quiz-option" data-correct="true">3</div>
+                    <div class="quiz-option">4</div>
+                </div>
+            </div>
+
+            
+            <div class="quiz-tile" data-question="2">
+                <p class="quiz-question">3. Which animal has a 45cm long tongue?</p>
+                <div class="quiz-options">
+                    <div class="quiz-option">🐧 Penguin</div>
+                    <div class="quiz-option" data-correct="true">🦒 Giraffe</div>
+                    <div class="quiz-option">🐬 Dolphin</div>
+                    <div class="quiz-option">🦘 Kangaroo</div>
+                </div>
+            </div>
+
+            
+            <div class="quiz-tile" data-question="3">
+                <p class="quiz-question">4. Which animal has unique stripes like fingerprints?</p>
+                <div class="quiz-options">
+                    <div class="quiz-option">🐯 Tiger</div>
+                    <div class="quiz-option" data-correct="true">🦓 Zebra</div>
+                    <div class="quiz-option">🐆 Leopard</div>
+                    <div class="quiz-option">🐈 Cat</div>
+                </div>
+            </div>
+
+            
+            <div class="quiz-tile" data-question="4">
+                <p class="quiz-question">5. Which animal can't walk backwards?</p>
+                <div class="quiz-options">
+                    <div class="quiz-option" data-correct="true">🦘 Kangaroo</div>
+                    <div class="quiz-option">🐨 Koala</div>
+                    <div class="quiz-option">🐻 Bear</div>
+                    <div class="quiz-option">🦁 Lion</div>
+                </div>
+            </div>
+
+            
+            <div class="quiz-tile" data-question="5">
+                <p class="quiz-question">6. What color is a polar bear's skin?</p>
+                <div class="quiz-options">
+                    <div class="quiz-option">White</div>
+                    <div class="quiz-option" data-correct="true">Black</div>
+                    <div class="quiz-option">Pink</div>
+                    <div class="quiz-option">Brown</div>
+                </div>
+            </div>
+
+            
+            <div class="quiz-tile" data-question="6">
+                <p class="quiz-question">7. Which bird can't fly but is an excellent swimmer?</p>
+                <div class="quiz-options">
+                    <div class="quiz-option">🦅 Eagle</div>
+                    <div class="quiz-option">🦉 Owl</div>
+                    <div class="quiz-option" data-correct="true">🐧 Penguin</div>
+                    <div class="quiz-option">🦃 Turkey</div>
+                </div>
+            </div>
+
+            
+            <div class="quiz-tile" data-question="7">
+                <p class="quiz-question">8. How many muscles does an elephant's trunk have?</p>
+                <div class="quiz-options">
+                    <div class="quiz-option">1,000</div>
+                    <div class="quiz-option">10,000</div>
+                    <div class="quiz-option" data-correct="true">40,000</div>
+                    <div class="quiz-option">100,000</div>
+                </div>
+            </div>
+
+            
+            <div class="quiz-tile" data-question="8">
+                <p class="quiz-question">9. Which animal has blue blood?</p>
+                <div class="quiz-options">
+                    <div class="quiz-option">🦀 Crab</div>
+                    <div class="quiz-option">🐙 Octopus</div>
+                    <div class="quiz-option">🦐 Shrimp</div>
+                    <div class="quiz-option" data-correct="true">All of the above</div>
+                </div>
+            </div>
+
+            
+            <div class="quiz-tile" data-question="9">
+                <p class="quiz-question">10. Which animal is immune to snake venom?</p>
+                <div class="quiz-options">
+                    <div class="quiz-option" data-correct="true">🦔 Hedgehog</div>
+                    <div class="quiz-option">🐀 Rat</div>
+                    <div class="quiz-option">🐈 Cat</div>
+                    <div class="quiz-option">🐶 Dog</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2 class="section-title">Achievement Badges</h2>
+            <div class="grid-4">
+                <div class="fact-tile" id="badge1">🐣 Beginner (0-3)</div>
+                <div class="fact-tile" id="badge2">🦊 Explorer (4-6)</div>
+                <div class="fact-tile" id="badge3">🦁 Expert (7-9)</div>
+                <div class="fact-tile" id="badge4">🐉 Legend (10)</div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2 class="section-title">Challenge Friends</h2>
+            <p>Share your score and challenge your friends to beat it!</p>
+            <div >
+                <button class="btn btn-secondary" onclick="shareScore()">📤 Share Score</button>
+                <button class="btn btn-primary" onclick="copyLink()">🔗 Copy Link</button>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2 class="section-title">Quiz Tips</h2>
+            <p>Review the Fun Facts page before taking the quiz for best results! Each question is based on our verified animal facts.</p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>🐾 AnimalFacts</h3>
+                <p>Making learning fun since 2012</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="animal-cards.html">Flip Cards</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="support.html">Support</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Our Team</h4>
+                <p>Dipesh Bam</p>
+                <p>Hari Narayan Chaudhary</p>
+                <p>Ishan Budhathoki</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Animal Facts Cards. All rights reserved All rights reserved By FDD A26 Group-3 students</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

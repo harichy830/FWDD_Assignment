@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Animal Facts Cards</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <h1>🐾 AnimalFacts</h1>
+            </div>
+            <button class="mobile-menu-toggle" aria-label="Toggle menu">☰</button>
+            <nav class="main-nav" aria-label="Main navigation">
+                <ul>
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">🏠 HOME</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="about.html" class="nav-link">👥 ABOUT</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="team.html">Our Team</a></li>
+                            <li><a href="reviews.html">Reviews</a></li>
+                            <li><a href="faq.html">FAQ</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a href="animal-cards.html" class="nav-link">🃏 CARDS</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="animal-cards.html">Flip Cards</a></li>
+                            <li><a href="gallery.html">Gallery</a></li>
+                            <li><a href="fun-facts.html">Fun Facts</a></li>
+                            <li><a href="quiz.html">Quiz</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a href="blog.html" class="nav-link">📝 BLOG</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="blog.html">Latest Posts</a></li>
+                            <li><a href="learning-tips.html">Learning Tips</a></li>
+                            <li><a href="how-it-works.html">How It Works</a></li>
+                            <li><a href="features.html">Features</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a href="login.html" class="nav-link active">🔐 ACCOUNT</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="login.html">Login</a></li>
+                            <li><a href="register.html" class="active">Register</a></li>
+                            <li><a href="support.html">Support</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="form-container">
+            <div >
+                <span >🚀</span>
+                <h2 >Join the Adventure!</h2>
+                <p >Create your free account</p>
+            </div>
+
+            <div >
+                <div class="fact-tile" >
+                    <span >🎮</span>
+                    <p >Interactive Cards</p>
+                </div>
+                <div class="fact-tile" >
+                    <span >📊</span>
+                    <p >Track Progress</p>
+                </div>
+                <div class="fact-tile" >
+                    <span >🏆</span>
+                    <p >Earn Badges</p>
+                </div>
+                <div class="fact-tile" >
+                    <span >🌟</span>
+                    <p >Save Favorites</p>
+                </div>
+            </div>
+            
+            <form id="registerForm">
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" class="form-control" placeholder="Enter your full name">
+                </div>
+                
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" class="form-control" placeholder="Enter your email">
+                </div>
+                
+                <div class="form-group">
+                    <label>Username</label>
+                    <input type="text" class="form-control" placeholder="Choose a username">
+                </div>
+                
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" class="form-control" id="password" placeholder="Create a password" onkeyup="checkPasswordStrength()">
+                </div>
+                
+                <div >
+                    <div id="strengthBar" ></div>
+                </div>
+                <p id="strengthText" >Enter a password</p>
+                
+                <div class="form-group">
+                    <label>Confirm Password</label>
+                    <input type="password" class="form-control" placeholder="Confirm your password">
+                </div>
+                
+                <div >
+                    <label >
+                        <input type="checkbox" required >
+                        <span >I agree to the <a href="#" >Terms of Service</a> and <a href="#" >Privacy Policy</a></span>
+                    </label>
+                </div>
+                
+                <button type="submit" class="btn btn-primary" >Create Account</button>
+            </form>
+            
+            <div >
+                <p>Or sign up with</p>
+                <div >
+                    <span >
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-google" viewBox="0 0 16 16">
+                            <path d="M15.545 6.558a9.4 9.4 0 0 1 .139 1.626c0 2.434-.87 4.492-2.384 5.885h.002C11.978 15.292 10.158 16 8 16A8 8 0 1 1 8 0a7.7 7.7 0 0 1 5.352 2.082l-2.284 2.284A4.35 4.35 0 0 0 8 3.166c-2.087 0-3.86 1.408-4.492 3.304a4.8 4.8 0 0 0 0 3.063h.003c.635 1.893 2.405 3.301 4.492 3.301 1.078 0 2.004-.276 2.722-.764h-.003a3.7 3.7 0 0 0 1.599-2.431H8v-3.08z"/>
+                        </svg>
+                    </span>
+                    <span >
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-facebook" viewBox="0 0 16 16">
+                            <path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951"/>
+                        </svg>
+                    </span>
+                    <span >
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-apple" viewBox="0 0 16 16">
+                            <path d="M11.182.008C11.148-.03 9.923.023 8.857 1.18c-1.066 1.156-.902 2.482-.878 2.516s1.52.087 2.475-1.258.762-2.391.728-2.43m3.314 11.733c-.048-.096-2.325-1.234-2.113-3.422s1.675-2.789 1.698-2.854-.597-.79-1.254-1.157a3.7 3.7 0 0 0-1.563-.434c-.108-.003-.483-.095-1.254.116-.508.139-1.653.589-1.968.607-.316.018-1.256-.522-2.267-.665-.647-.125-1.333.131-1.824.328-.49.196-1.422.754-2.074 2.237-.652 1.482-.311 3.83-.067 4.56s.625 1.924 1.273 2.796c.576.984 1.34 1.667 1.659 1.899s1.219.386 1.843.067c.502-.308 1.408-.485 1.766-.472.357.013 1.061.154 1.782.539.571.197 1.111.115 1.652-.105.541-.221 1.324-1.059 2.238-2.758q.52-1.185.473-1.282"/>
+                        </svg>
+                    </span>
+                </div>
+            </div>
+            
+            <div >
+                <p>Already have an account? <a href="login.html" >Sign in</a></p>
+            </div>
+            
+            <div >
+                <p >🎓 Demo Registration - No actual data stored</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>🐾 AnimalFacts</h3>
+                <p>Making learning fun since 2012</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="animal-cards.html">Flip Cards</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="support.html">Support</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Our Team</h4>
+                <p>Dipesh Bam</p>
+                <p>Hari Narayan Chaudhary</p>
+                <p>Ishan Budhathoki</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Animal Facts Cards. All rights reserved All rights reserved By FDD A26 Group-3 students</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

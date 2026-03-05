@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support - Animal Facts Cards</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <h1>🐾 AnimalFacts</h1>
+            </div>
+            <button class="mobile-menu-toggle" aria-label="Toggle menu">☰</button>
+            <nav class="main-nav" aria-label="Main navigation">
+                <ul>
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">🏠 HOME</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="about.html" class="nav-link">👥 ABOUT</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="team.html">Our Team</a></li>
+                            <li><a href="reviews.html">Reviews</a></li>
+                            <li><a href="faq.html">FAQ</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a href="animal-cards.html" class="nav-link">🃏 CARDS</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="animal-cards.html">Flip Cards</a></li>
+                            <li><a href="gallery.html">Gallery</a></li>
+                            <li><a href="fun-facts.html">Fun Facts</a></li>
+                            <li><a href="quiz.html">Quiz</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a href="blog.html" class="nav-link">📝 BLOG</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="blog.html">Latest Posts</a></li>
+                            <li><a href="learning-tips.html">Learning Tips</a></li>
+                            <li><a href="how-it-works.html">How It Works</a></li>
+                            <li><a href="features.html">Features</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a href="login.html" class="nav-link active">🔐 ACCOUNT</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="login.html">Login</a></li>
+                            <li><a href="register.html">Register</a></li>
+                            <li><a href="support.html" class="active">Support</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="section">
+            <h2 class="section-title">We're Here to Help!</h2>
+            <p>Have questions, issues, or suggestions? Contact us through any of these channels.</p>
+        </section>
+
+        
+        <section class="grid-4">
+            <div class="fact-tile" >
+                <span >📧</span>
+                <h3>Email</h3>
+                <p >support@animalfacts.edu.np</p>
+                <p >24hr response time</p>
+            </div>
+            <div class="fact-tile" >
+                <span >📞</span>
+                <h3>Phone</h3>
+                <p >+977-9812345678</p>
+                <p >Mon-Fri, 9am-5pm</p>
+            </div>
+            <div class="fact-tile" >
+                <span >💬</span>
+                <h3>Live Chat</h3>
+                <p >Click to start</p>
+                <p >Average 2min response</p>
+            </div>
+            <div class="fact-tile" >
+                <span >🏫</span>
+                <h3>Visit Us</h3>
+                <p >Techspire College</p>
+                <p >By appointment</p>
+            </div>
+        </section>
+
+        
+        <section class="section">
+            <h2 class="section-title">Report a Problem</h2>
+            <form >
+                <div class="grid-2" >
+                    <div class="form-group">
+                        <input type="text" class="form-control" placeholder="Your name">
+                    </div>
+                    <div class="form-group">
+                        <input type="email" class="form-control" placeholder="Your email">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <select class="form-control">
+                        <option>Select issue type</option>
+                        <option>Card not flipping</option>
+                        <option>Images not loading</option>
+                        <option>Navigation issue</option>
+                        <option>Wrong fact found</option>
+                        <option>Other issue</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <textarea class="form-control" rows="4" placeholder="Describe the problem in detail..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" onclick="alert('Thank you for your report! We\'ll look into it.'); return false;">Submit Report</button>
+            </form>
+        </section>
+
+        
+        <section class="section">
+            <h2 class="section-title">Suggest an Animal</h2>
+            <p>Want to see a new animal on our cards? Tell us what you'd like to learn about!</p>
+            <form >
+                <div class="grid-2" >
+                    <div class="form-group">
+                        <input type="text" class="form-control" placeholder="Your name">
+                    </div>
+                    <div class="form-group">
+                        <input type="email" class="form-control" placeholder="Your email">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <input type="text" class="form-control" placeholder="Animal name">
+                </div>
+                <div class="form-group">
+                    <textarea class="form-control" rows="3" placeholder="Why do you like this animal? Any facts you know?"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" onclick="alert('Thanks for your suggestion! We\'ll consider adding it.'); return false;">Submit Suggestion</button>
+            </form>
+        </section>
+
+        
+        <section class="section">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <div class="grid-2">
+                <div class="fact-tile">
+                    <h3 >❓ How do I flip cards?</h3>
+                    <p>Simply click or tap on any card. It will flip smoothly to reveal facts on the back.</p>
+                </div>
+                <div class="fact-tile">
+                    <h3 >❓ Is this really free?</h3>
+                    <p>Yes! 100% free forever. No hidden costs or subscriptions.</p>
+                </div>
+            </div>
+            <div >
+                <a href="faq.html" class="btn btn-primary">View All FAQs</a>
+            </div>
+        </section>
+
+        
+        <section class="section">
+            <h2 class="section-title">Support Hours</h2>
+            <div class="grid-3">
+                <div class="fact-tile">
+                    <h3>Sunday-Thursday</h3>
+                    <p>9:00 AM - 5:00 PM</p>
+                </div>
+                <div class="fact-tile">
+                    <h3>Friday</h3>
+                    <p>10:00 AM - 2:00 PM</p>
+                </div>
+                <div class="fact-tile">
+                    <h3>Saturday</h3>
+                    <p>Closed</p>
+                </div>
+            </div>
+            <p >We aim to respond to all inquiries within 24 hours during business days.</p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>🐾 AnimalFacts</h3>
+                <p>Making learning fun since 2012</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="animal-cards.html">Flip Cards</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="support.html">Support</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Our Team</h4>
+                <p>Dipesh Bam</p>
+                <p>Hari Narayan Chaudhary</p>
+                <p>Ishan Budhathoki</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Animal Facts Cards. All rights reserved All rights reserved By FDD A26 Group-3 students</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
